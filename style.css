@@ -47,6 +47,7 @@ button{font:inherit;color:#fff;cursor:pointer;border-radius:0}
 
 .book{width:min(620px,100%);min-height:min(56vh,520px);background:#fbf1d6;color:#2a2016;text-align:left;padding:clamp(28px,5vw,56px);display:flex;flex-direction:column;gap:24px;border:8px solid #6b3a1c;box-shadow:0 0 0 4px #2c1507,inset 0 0 0 4px #e2cf9f,inset 20px 0 0 #efe0b8,16px 16px 0 #0006;animation:rise .35s steps(6)}
 .book .to{font-size:22px}
+.book .from{font-size:22px;margin-top:auto;text-align:right}
 .book .body{font-size:clamp(24px,2.6vw,36px);line-height:1.5;text-wrap:pretty}
 @keyframes rise{from{transform:translateY(60px);opacity:0}}
 
