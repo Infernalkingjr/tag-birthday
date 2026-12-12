@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A gift for Tag</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-stage="title">
+<canvas id="world" aria-hidden="true"></canvas>
+<div id="dim"></div>
+
+<section class="screen" data-for="title">
+  <div class="logo">
+    <h1>1 new gift</h1>
+    <p class="splash">For Tag!</p>
+  </div>
+  <div class="startbox"><button class="mc" id="start">Join as The_frownincrown</button>
+  <p class="hint">Sound on. You will need a mouse, a keyboard and no mercy.</p></div>
+</section>
+
+<section class="screen hud" data-for="gift cake">
+  <p id="task" class="task" aria-live="polite"></p>
+  <div class="xpwrap">
+    <span id="xpnum" class="xpnum"></span>
+    <div class="xp" aria-hidden="true"><i id="xpfill"></i></div>
+  </div>
+</section>
+
+<section class="screen win" data-for="win">
+  <h2>Level up!</h2>
+  <button class="mc" id="toLetter">Read your letter</button>
+</section>
+
+<section class="screen" data-for="letter">
+  <article class="book">
+    <p class="to">To Tag,</p>
+    <p class="body">Thank you for being a good friend that always stays loyal.</p>
+  </article>
+  <button class="mc" id="toPhotos">See the pictures</button>
+</section>
+
+<section class="screen wall" data-for="photos">
+  <div class="frames">
+    <figure class="f1"><img src="img/skywars.jpg" alt="The squad lined up under giant Sky Wars letters"></figure>
+    <figure class="f2"><img src="img/tutorial.jpg" alt="The old Minecraft tutorial world, with sheep and a crafting table"></figure>
+    <figure class="f3"><img src="img/sunset.jpg" alt="Steve resting in a field at sunset"></figure>
+  </div>
+  <button class="mc" id="toFinal">One last thing</button>
+</section>
+
+<section class="screen final" data-for="final">
+  <div class="logo">
+    <h2>Happy birthday, Tag!</h2>
+    <p class="splash">The_frownincrown</p>
+  </div>
+  <button class="mc" id="again">Play again</button>
+</section>
+
+<canvas id="fx" aria-hidden="true"></canvas>
+<div id="toast" role="status"><svg viewBox="0 0 16 16" shape-rendering="crispEdges" aria-hidden="true"><path fill="#fff4cf" d="M2 6h12v3H2z"/><path fill="#c9843a" d="M2 9h12v5H2z"/><path fill="#d92f3c" d="M2 11h12v1H2z"/><path fill="#fff4cf" d="M4 9h1v1H4zM8 9h2v1H8zM12 9h1v1h-1z"/><path fill="#58b9e0" d="M4 3h1v3H4z"/><path fill="#ee6079" d="M8 3h1v3H8z"/><path fill="#f2c230" d="M11 3h1v3h-1z"/></svg><div><b>Advancement made!</b><span id="toastText"></span></div></div>
+<button id="mute" aria-pressed="false">Music: on</button>
+<script src="app.js"></script>
+</body>
+</html>
